@@ -13,14 +13,16 @@ The training functions read `fea` and `gnd` from each MAT file. `fea` is a finit
 
 ## Prepare from local files
 
-For Yale and COIL20, pass a feature MAT file. For ORL, GT, and Faces94, pass the root image directory.
+Run these commands in MATLAB from the repository root. Replace the example paths with local paths. If the MAT files already have the tensor shapes above, place them in `data/` and skip preprocessing.
 
-    python -m pip install numpy scipy pillow
-    python data/prepare.py ORL path/to/att_faces data/ORL.mat
-
-For COIL100, use MATLAB with Image Processing Toolbox. Pass the directory containing the unzipped PNG files.
-
-    addpath('matlab/preprocessing');
+    addpath('data', 'matlab/preprocessing');
+    prepare('Yale', 'path/to/Yale_32x32.mat', 'data/Yale.mat');
+    prepare('COIL20', 'path/to/COIL20_features.mat', 'data/COIL20.mat');
+    prepare('ORL', 'path/to/att_faces', 'data/ORL.mat');
+    prepare('GT', 'path/to/gt_db', 'data/GT.mat');
+    prepare('Faces94', 'path/to/faces94', 'data/Faces94.mat');
     prepare_coil100('path/to/coil-100', 'data/COIL100_first20.mat');
 
-Place the resulting MAT files in the data directory before running the main experiments.
+For Yale and COIL20, the source MAT file must contain `fea` with one row per sample and 1024 columns, plus the labels in `gnd`. Use separate paths for input and output.
+
+For ORL and GT, point to the parent directory of the subject folders. For Faces94, use the directory containing the group folders. For COIL100, use the directory containing the PNG files. COIL100 preprocessing requires Image Processing Toolbox.
