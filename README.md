@@ -6,7 +6,7 @@ MATLAB implementation of TMANTR for image clustering. It learns nonnegative tens
 
 - MATLAB R2024a
 - Preprocessed image tensors in MAT format. See [Dataset preparation](data/README.md).
-- Python with NumPy, SciPy, and Pillow for the optional dataset preparation scripts. Preparing COIL100 from PNG files uses MATLAB Image Processing Toolbox.
+- Image Processing Toolbox for preparing COIL100 from PNG files.
 
 ## Run
 
