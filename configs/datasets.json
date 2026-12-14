@@ -1,0 +1,65 @@
+{
+  "Yale": {
+    "File": "Yale.mat",
+    "Shape": [
+      32,
+      32,
+      165
+    ],
+    "Classes": 15,
+    "SHA256": "b4fe1cac7b6ecfa3ba1e681f783f26316c066473ce1f2fc202d1fbfd2ed788be"
+  },
+  "ORL": {
+    "File": "ORL.mat",
+    "Shape": [
+      32,
+      32,
+      400
+    ],
+    "Classes": 40,
+    "SHA256": "cd72a84fccdd389e2a19f4254b9df360c7c4670900aa98332b0da7e5b2b402d6"
+  },
+  "GT": {
+    "File": "GT.mat",
+    "Shape": [
+      48,
+      48,
+      3,
+      750
+    ],
+    "Classes": 50,
+    "SHA256": "aa426ee90a92cd6ce48125d3731b28e0ddb66df11338e4089135bdeaf2281d54"
+  },
+  "Faces94": {
+    "File": "Faces94.mat",
+    "Shape": [
+      50,
+      45,
+      3,
+      1440
+    ],
+    "Classes": 72,
+    "SHA256": "eef7f024135d7ed50be24dd743ae659481c1185e8691901d46d074872f84c63a"
+  },
+  "COIL20": {
+    "File": "COIL20.mat",
+    "Shape": [
+      32,
+      32,
+      1440
+    ],
+    "Classes": 20,
+    "SHA256": "90069a14d1bcf582119ceb869d29133dbd087988d8883341f97b85f835adff47"
+  },
+  "COIL100_first20": {
+    "File": "COIL100_first20.mat",
+    "Shape": [
+      32,
+      32,
+      3,
+      1440
+    ],
+    "Classes": 20,
+    "SHA256": "0a84659b03cce5084de82a18c3f76700935dccd9936f75b01751bb785e51ed2e"
+  }
+}

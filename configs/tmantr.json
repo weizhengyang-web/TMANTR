@@ -1,0 +1,221 @@
+{
+  "Yale": {
+    "id": "main",
+    "p": {
+      "alpha": 0.03,
+      "gamma": 0.1,
+      "beta": 2,
+      "nu": 1,
+      "lambda": 0.01,
+      "xi": 0.01,
+      "rho": 1
+    },
+    "o": {
+      "maxIter": 200,
+      "coreSteps": 20,
+      "zSteps": 20,
+      "projectionMax": 2000,
+      "projectionTol": 1e-09,
+      "initStarts": 20,
+      "initScans": 50,
+      "labelScans": 10,
+      "tol": 0,
+      "stableRounds": 5,
+      "mode": "joint",
+      "swapBudget": 10,
+      "jointEvery": 10,
+      "jointMoves": 6,
+      "jointSwaps": 6,
+      "fixedZ": false
+    },
+    "r": [
+      3,
+      3,
+      5
+    ],
+    "k": 15
+  },
+  "ORL": {
+    "id": "main",
+    "p": {
+      "alpha": 0.03,
+      "gamma": 0.1,
+      "beta": 2,
+      "nu": 1,
+      "lambda": 0.01,
+      "xi": 0.01,
+      "rho": 1
+    },
+    "o": {
+      "maxIter": 200,
+      "coreSteps": 20,
+      "zSteps": 20,
+      "projectionMax": 2000,
+      "projectionTol": 1e-09,
+      "initStarts": 20,
+      "initScans": 50,
+      "labelScans": 10,
+      "tol": 0,
+      "stableRounds": 5,
+      "mode": "joint",
+      "swapBudget": 10,
+      "jointEvery": 10,
+      "jointMoves": 6,
+      "jointSwaps": 6,
+      "fixedZ": false
+    },
+    "r": [
+      3,
+      3,
+      5
+    ],
+    "k": 15
+  },
+  "GT": {
+    "id": "main",
+    "p": {
+      "alpha": 0.03,
+      "gamma": 0.1,
+      "beta": 2,
+      "nu": 1,
+      "lambda": 0.01,
+      "xi": 0.01,
+      "rho": 1
+    },
+    "o": {
+      "maxIter": 200,
+      "coreSteps": 20,
+      "zSteps": 20,
+      "projectionMax": 2000,
+      "projectionTol": 1e-09,
+      "initStarts": 20,
+      "initScans": 50,
+      "labelScans": 10,
+      "tol": 0,
+      "stableRounds": 5,
+      "mode": "joint",
+      "swapBudget": 10,
+      "jointEvery": 10,
+      "jointMoves": 6,
+      "jointSwaps": 6,
+      "fixedZ": false
+    },
+    "r": [
+      3,
+      3,
+      3,
+      5
+    ],
+    "k": 15
+  },
+  "Faces94": {
+    "id": "main",
+    "p": {
+      "alpha": 0.03,
+      "gamma": 0.1,
+      "beta": 2,
+      "nu": 1,
+      "lambda": 0.01,
+      "xi": 0.01,
+      "rho": 1
+    },
+    "o": {
+      "maxIter": 200,
+      "coreSteps": 20,
+      "zSteps": 20,
+      "projectionMax": 2000,
+      "projectionTol": 1e-09,
+      "initStarts": 20,
+      "initScans": 50,
+      "labelScans": 10,
+      "tol": 0,
+      "stableRounds": 5,
+      "mode": "joint",
+      "swapBudget": 10,
+      "jointEvery": 10,
+      "jointMoves": 6,
+      "jointSwaps": 6,
+      "fixedZ": false
+    },
+    "r": [
+      3,
+      3,
+      3,
+      5
+    ],
+    "k": 15
+  },
+  "COIL20": {
+    "id": "main",
+    "p": {
+      "alpha": 0.03,
+      "gamma": 0.1,
+      "beta": 2,
+      "nu": 1,
+      "lambda": 0.01,
+      "xi": 0.01,
+      "rho": 1
+    },
+    "o": {
+      "maxIter": 200,
+      "coreSteps": 20,
+      "zSteps": 20,
+      "projectionMax": 2000,
+      "projectionTol": 1e-09,
+      "initStarts": 20,
+      "initScans": 50,
+      "labelScans": 10,
+      "tol": 0,
+      "stableRounds": 5,
+      "mode": "joint",
+      "swapBudget": 10,
+      "jointEvery": 10,
+      "jointMoves": 6,
+      "jointSwaps": 6,
+      "fixedZ": false
+    },
+    "r": [
+      3,
+      3,
+      5
+    ],
+    "k": 15
+  },
+  "COIL100_first20": {
+    "id": "main",
+    "p": {
+      "alpha": 0.03,
+      "gamma": 0.1,
+      "beta": 2,
+      "nu": 1,
+      "lambda": 0.01,
+      "xi": 0.01,
+      "rho": 1
+    },
+    "o": {
+      "maxIter": 200,
+      "coreSteps": 20,
+      "zSteps": 20,
+      "projectionMax": 2000,
+      "projectionTol": 1e-09,
+      "initStarts": 20,
+      "initScans": 50,
+      "labelScans": 10,
+      "tol": 0,
+      "stableRounds": 5,
+      "mode": "joint",
+      "swapBudget": 10,
+      "jointEvery": 10,
+      "jointMoves": 6,
+      "jointSwaps": 6,
+      "fixedZ": false
+    },
+    "r": [
+      3,
+      3,
+      3,
+      5
+    ],
+    "k": 15
+  }
+}
