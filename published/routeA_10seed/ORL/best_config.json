@@ -1,0 +1,34 @@
+{
+  "dataset": "ORL",
+  "config": {
+    "k": 5,
+    "nu": 0.1,
+    "gamma": 0.01,
+    "lambda": 0.01,
+    "alpha": 0.1,
+    "beta": 5,
+    "xi": 0.001,
+    "M0": 20,
+    "r": [
+      10,
+      4,
+      4
+    ]
+  },
+  "numSeeds": 10,
+  "ACC_mean": 84.35,
+  "ACC_std": 1.453921899170959,
+  "NMI_mean": 93.579954792411428,
+  "NMI_std": 0.43130416784910103,
+  "ARI_mean": 80.186063716431363,
+  "ARI_std": 1.319110686067944,
+  "Sec_mean": 27.32143436,
+  "IntraA_mean": 0.93705493934624884,
+  "IntraS_mean": 0.34554682703019324,
+  "EffDegRatio_mean": 0.096166713099757245,
+  "NnzRatio_mean": 0.2756578947368421,
+  "maxEffDegRatio": 0.25,
+  "initGraph": "Z_prop",
+  "initY": "mixed",
+  "maxIter": 100
+}

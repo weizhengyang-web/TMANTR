@@ -4,14 +4,14 @@ arguments
     dataset (1,1) string
     dataDir (1,1) string = ""
     outputDir (1,1) string = ""
-    seeds (1,:) double {mustBeInteger,mustBePositive} = 1:5
+    seeds (1,:) double {mustBeInteger,mustBePositive} = 1:10
     strictHash (1,1) logical = false
 end
 here = fileparts(mfilename('fullpath'));
 root = fileparts(here);
 addpath(fullfile(here, 'core'));
 if strlength(dataDir) == 0, dataDir = fullfile(root, 'data'); end
-if strlength(outputDir) == 0, outputDir = fullfile(root, 'results'); end
+if strlength(outputDir) == 0, outputDir = fullfile(root, 'results', 'main'); end
 assert(~isempty(seeds) && numel(unique(seeds)) == numel(seeds));
 configs = jsondecode(fileread(fullfile(root, 'configs', 'tmantr.json')));
 manifest = jsondecode(fileread(fullfile(root, 'configs', 'datasets.json')));
@@ -71,5 +71,3 @@ for name = sets
     end
 end
 end
-
-

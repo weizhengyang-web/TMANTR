@@ -1,0 +1,1059 @@
+{
+  "datasets": [
+    "Yale",
+    "ORL",
+    "GT",
+    "Faces94",
+    "COIL20",
+    "COIL100_first20"
+  ],
+  "methods": [
+    "K-means",
+    "NMF",
+    "GNMF",
+    "NTR-MU",
+    "GNTR-MU",
+    "HGNTR-MU",
+    "AGRNTR",
+    "R-CDC",
+    "N-DSC",
+    "TMANTR"
+  ],
+  "friedman_permutations": 99999,
+  "friedman_seed": 42,
+  "acc_sign_tests": {
+    "K-means": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    },
+    "NMF": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    },
+    "GNMF": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    },
+    "NTR-MU": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    },
+    "GNTR-MU": {
+      "wins": 5,
+      "losses": 1,
+      "p": 0.21875,
+      "p_holm": 0.4375
+    },
+    "HGNTR-MU": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    },
+    "AGRNTR": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    },
+    "R-CDC": {
+      "wins": 5,
+      "losses": 1,
+      "p": 0.21875,
+      "p_holm": 0.4375
+    },
+    "N-DSC": {
+      "wins": 6,
+      "losses": 0,
+      "p": 0.03125,
+      "p_holm": 0.28125
+    }
+  },
+  "wilcoxon": {
+    "metric": "ACC",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sample_sizes": {
+      "Yale": 165,
+      "ORL": 400,
+      "GT": 750,
+      "Faces94": 1440,
+      "COIL20": 1440,
+      "COIL100_first20": 1440
+    },
+    "method": "Two-sided exact sign flips on nonzero matched-count differences with average ranks",
+    "baseline": {
+      "reference": "TMANTR",
+      "n_comparisons": 54,
+      "counts_at_0_05": {
+        "p": {
+          "wins": 50,
+          "losses": 0,
+          "nonsignificant": 4
+        },
+        "holm_within_dataset": {
+          "wins": 50,
+          "losses": 0,
+          "nonsignificant": 4
+        },
+        "holm_global": {
+          "wins": 0,
+          "losses": 0,
+          "nonsignificant": 54
+        },
+        "bh_global": {
+          "wins": 50,
+          "losses": 0,
+          "nonsignificant": 4
+        }
+      },
+      "tests": {
+        "Yale": {
+          "K-means": {
+            "nonzero_pairs": 10,
+            "delta_pp": 5.575757575757575,
+            "sd_pp": 3.2044250600239765,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 2.121212121212121,
+            "sd_pp": 3.9406887279052847,
+            "p": 0.201171875,
+            "holm_within_dataset": 0.6328125,
+            "holm_global": 0.6328125,
+            "bh_global": 0.20890925480769232
+          },
+          "GNMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 6.242424242424242,
+            "sd_pp": 3.182058672970168,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 7.2727272727272725,
+            "sd_pp": 3.4164716212702553,
+            "p": 0.00390625,
+            "holm_within_dataset": 0.0234375,
+            "holm_global": 0.10546875,
+            "bh_global": 0.00430484693877551
+          },
+          "GNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": -1.6363636363636365,
+            "sd_pp": 3.332414933168958,
+            "p": 0.2265625,
+            "holm_within_dataset": 0.6328125,
+            "holm_global": 0.6328125,
+            "bh_global": 0.23083726415094338
+          },
+          "HGNTR-MU": {
+            "nonzero_pairs": 8,
+            "delta_pp": 2.242424242424242,
+            "sd_pp": 2.119768628618129,
+            "p": 0.0078125,
+            "holm_within_dataset": 0.0390625,
+            "holm_global": 0.10546875,
+            "bh_global": 0.0084375
+          },
+          "AGRNTR": {
+            "nonzero_pairs": 10,
+            "delta_pp": 9.151515151515152,
+            "sd_pp": 3.6414106389817706,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "R-CDC": {
+            "nonzero_pairs": 10,
+            "delta_pp": -1.8181818181818181,
+            "sd_pp": 3.404504958859135,
+            "p": 0.158203125,
+            "holm_within_dataset": 0.6328125,
+            "holm_global": 0.6328125,
+            "bh_global": 0.1675091911764706
+          },
+          "N-DSC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 0.8484848484848485,
+            "sd_pp": 5.015637214927749,
+            "p": 0.580078125,
+            "holm_within_dataset": 0.6328125,
+            "holm_global": 0.6328125,
+            "bh_global": 0.580078125
+          }
+        },
+        "ORL": {
+          "K-means": {
+            "nonzero_pairs": 10,
+            "delta_pp": 17.9,
+            "sd_pp": 2.9183328574147716,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 15.375,
+            "sd_pp": 2.7163343355011036,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 10.325,
+            "sd_pp": 3.399448484681008,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 23.25,
+            "sd_pp": 2.891558595482912,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 10.05,
+            "sd_pp": 2.7330284382794927,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "HGNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 9.45,
+            "sd_pp": 2.3857214143035783,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "AGRNTR": {
+            "nonzero_pairs": 10,
+            "delta_pp": 22.05,
+            "sd_pp": 3.0156996608489455,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "R-CDC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 11.875,
+            "sd_pp": 3.6652459368748747,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "N-DSC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 14.125,
+            "sd_pp": 4.681894796862579,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          }
+        },
+        "GT": {
+          "K-means": {
+            "nonzero_pairs": 10,
+            "delta_pp": 13.16,
+            "sd_pp": 2.0328657628767677,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 12.373333333333333,
+            "sd_pp": 1.0569931730627378,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 9.213333333333333,
+            "sd_pp": 1.9479143642291799,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 14.626666666666667,
+            "sd_pp": 2.3652212591929476,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 9.320000000000002,
+            "sd_pp": 1.7970620742660595,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "HGNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 8.586666666666668,
+            "sd_pp": 3.264292410044112,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "AGRNTR": {
+            "nonzero_pairs": 10,
+            "delta_pp": 9.946666666666665,
+            "sd_pp": 1.2463477508502123,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "R-CDC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 8.24,
+            "sd_pp": 1.942176455092598,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "N-DSC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 10.04,
+            "sd_pp": 2.268017026957227,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          }
+        },
+        "Faces94": {
+          "K-means": {
+            "nonzero_pairs": 10,
+            "delta_pp": 19.59027777777778,
+            "sd_pp": 2.4609976320576057,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 21.493055555555557,
+            "sd_pp": 2.221317813645338,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 18.631944444444443,
+            "sd_pp": 3.246530872448515,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 17.32638888888889,
+            "sd_pp": 2.517567307434357,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 19.618055555555557,
+            "sd_pp": 2.43996195705012,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "HGNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 15.76388888888889,
+            "sd_pp": 2.1334004458322147,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "AGRNTR": {
+            "nonzero_pairs": 10,
+            "delta_pp": 18.062500000000004,
+            "sd_pp": 1.73640429623189,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "R-CDC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 15.618055555555555,
+            "sd_pp": 3.086343556158198,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "N-DSC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 13.583333333333334,
+            "sd_pp": 3.003591528708688,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          }
+        },
+        "COIL20": {
+          "K-means": {
+            "nonzero_pairs": 10,
+            "delta_pp": 16.46527777777778,
+            "sd_pp": 2.133513467349928,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 23.59722222222222,
+            "sd_pp": 2.3796026082916035,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 5.354166666666666,
+            "sd_pp": 2.59929070268496,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 20.083333333333332,
+            "sd_pp": 3.880447186906474,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 6.0,
+            "sd_pp": 3.004483389695719,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "HGNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 6.458333333333333,
+            "sd_pp": 2.9495500807771253,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "AGRNTR": {
+            "nonzero_pairs": 10,
+            "delta_pp": 20.340277777777775,
+            "sd_pp": 3.1531567591876835,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "R-CDC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 24.02777777777778,
+            "sd_pp": 5.191485094817469,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "N-DSC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 25.61111111111111,
+            "sd_pp": 6.358775650844884,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          }
+        },
+        "COIL100_first20": {
+          "K-means": {
+            "nonzero_pairs": 10,
+            "delta_pp": 23.71527777777778,
+            "sd_pp": 2.951593130187973,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 28.930555555555557,
+            "sd_pp": 2.652094960923501,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNMF": {
+            "nonzero_pairs": 10,
+            "delta_pp": 15.055555555555555,
+            "sd_pp": 2.4323846732995595,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "NTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 23.458333333333332,
+            "sd_pp": 4.109536318335035,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "GNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 8.784722222222221,
+            "sd_pp": 3.041009498318191,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "HGNTR-MU": {
+            "nonzero_pairs": 10,
+            "delta_pp": 9.86111111111111,
+            "sd_pp": 4.509910402450855,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "AGRNTR": {
+            "nonzero_pairs": 10,
+            "delta_pp": 29.48611111111111,
+            "sd_pp": 6.6997155366183225,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "R-CDC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 34.25,
+            "sd_pp": 4.335420121151599,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          },
+          "N-DSC": {
+            "nonzero_pairs": 10,
+            "delta_pp": 35.68055555555555,
+            "sd_pp": 5.346149884459434,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.017578125,
+            "holm_global": 0.10546875,
+            "bh_global": 0.002197265625
+          }
+        }
+      }
+    },
+    "ablation": {
+      "reference": "A",
+      "n_comparisons": 36,
+      "counts_at_0_05": {
+        "p": {
+          "wins": 19,
+          "losses": 1,
+          "nonsignificant": 16
+        },
+        "holm_within_dataset": {
+          "wins": 19,
+          "losses": 1,
+          "nonsignificant": 16
+        },
+        "holm_global": {
+          "wins": 0,
+          "losses": 0,
+          "nonsignificant": 36
+        },
+        "bh_global": {
+          "wins": 19,
+          "losses": 1,
+          "nonsignificant": 16
+        }
+      },
+      "tests": {
+        "Yale": {
+          "B": {
+            "nonzero_pairs": 10,
+            "delta_pp": 6.484848484848484,
+            "sd_pp": 3.476274036290906,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "C": {
+            "nonzero_pairs": 10,
+            "delta_pp": 11.030303030303031,
+            "sd_pp": 4.604997219089015,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "D": {
+            "nonzero_pairs": 4,
+            "delta_pp": 0.12121212121212122,
+            "sd_pp": 0.38330638305071263,
+            "p": 0.625,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 0.8035714285714286
+          },
+          "E": {
+            "nonzero_pairs": 8,
+            "delta_pp": 0.42424242424242425,
+            "sd_pp": 0.4989530923324634,
+            "p": 0.0625,
+            "holm_within_dataset": 0.25,
+            "holm_global": 1.0,
+            "bh_global": 0.10714285714285714
+          },
+          "F": {
+            "nonzero_pairs": 5,
+            "delta_pp": 0.0,
+            "sd_pp": 0.5713994191406445,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          },
+          "G": {
+            "nonzero_pairs": 1,
+            "delta_pp": 0.06060606060606061,
+            "sd_pp": 0.19165319152535631,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          }
+        },
+        "ORL": {
+          "B": {
+            "nonzero_pairs": 10,
+            "delta_pp": 13.025,
+            "sd_pp": 3.895242825122289,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "C": {
+            "nonzero_pairs": 10,
+            "delta_pp": 8.575,
+            "sd_pp": 2.309551423497164,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "D": {
+            "nonzero_pairs": 10,
+            "delta_pp": 1.825,
+            "sd_pp": 1.4242444390701414,
+            "p": 0.005859375,
+            "holm_within_dataset": 0.015625,
+            "holm_global": 0.140625,
+            "bh_global": 0.015066964285714288
+          },
+          "E": {
+            "nonzero_pairs": 9,
+            "delta_pp": 1.925,
+            "sd_pp": 1.4339630399699987,
+            "p": 0.00390625,
+            "holm_within_dataset": 0.015625,
+            "holm_global": 0.1015625,
+            "bh_global": 0.01171875
+          },
+          "F": {
+            "nonzero_pairs": 9,
+            "delta_pp": 1.475,
+            "sd_pp": 1.3252358280698573,
+            "p": 0.0078125,
+            "holm_within_dataset": 0.015625,
+            "holm_global": 0.171875,
+            "bh_global": 0.017578125
+          },
+          "G": {
+            "nonzero_pairs": 10,
+            "delta_pp": 1.775,
+            "sd_pp": 1.288032522018671,
+            "p": 0.00390625,
+            "holm_within_dataset": 0.015625,
+            "holm_global": 0.1015625,
+            "bh_global": 0.01171875
+          }
+        },
+        "GT": {
+          "B": {
+            "nonzero_pairs": 10,
+            "delta_pp": 8.693333333333333,
+            "sd_pp": 1.1292737751578485,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "C": {
+            "nonzero_pairs": 10,
+            "delta_pp": 5.506666666666667,
+            "sd_pp": 2.0192163251868864,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "D": {
+            "nonzero_pairs": 10,
+            "delta_pp": 1.0133333333333334,
+            "sd_pp": 0.8871093297688639,
+            "p": 0.009765625,
+            "holm_within_dataset": 0.0390625,
+            "holm_global": 0.1953125,
+            "bh_global": 0.017578125
+          },
+          "E": {
+            "nonzero_pairs": 10,
+            "delta_pp": 1.0133333333333334,
+            "sd_pp": 0.8871093297688639,
+            "p": 0.009765625,
+            "holm_within_dataset": 0.0390625,
+            "holm_global": 0.1953125,
+            "bh_global": 0.017578125
+          },
+          "F": {
+            "nonzero_pairs": 10,
+            "delta_pp": 0.8666666666666667,
+            "sd_pp": 0.8805161224959533,
+            "p": 0.009765625,
+            "holm_within_dataset": 0.0390625,
+            "holm_global": 0.1953125,
+            "bh_global": 0.017578125
+          },
+          "G": {
+            "nonzero_pairs": 1,
+            "delta_pp": 0.013333333333333334,
+            "sd_pp": 0.04216370213557839,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          }
+        },
+        "Faces94": {
+          "B": {
+            "nonzero_pairs": 10,
+            "delta_pp": 17.458333333333332,
+            "sd_pp": 2.5177694964613786,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "C": {
+            "nonzero_pairs": 10,
+            "delta_pp": 37.923611111111114,
+            "sd_pp": 8.714375475892822,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "D": {
+            "nonzero_pairs": 9,
+            "delta_pp": 0.05555555555555555,
+            "sd_pp": 0.11712139482105108,
+            "p": 0.18359375,
+            "holm_within_dataset": 0.55078125,
+            "holm_global": 1.0,
+            "bh_global": 0.2873641304347826
+          },
+          "E": {
+            "nonzero_pairs": 9,
+            "delta_pp": 0.05555555555555555,
+            "sd_pp": 0.11712139482105108,
+            "p": 0.18359375,
+            "holm_within_dataset": 0.55078125,
+            "holm_global": 1.0,
+            "bh_global": 0.2873641304347826
+          },
+          "F": {
+            "nonzero_pairs": 8,
+            "delta_pp": -0.11805555555555555,
+            "sd_pp": 0.12270702111757935,
+            "p": 0.0078125,
+            "holm_within_dataset": 0.03125,
+            "holm_global": 0.171875,
+            "bh_global": 0.017578125
+          },
+          "G": {
+            "nonzero_pairs": 0,
+            "delta_pp": 0.0,
+            "sd_pp": 0.0,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          }
+        },
+        "COIL20": {
+          "B": {
+            "nonzero_pairs": 10,
+            "delta_pp": 75.02083333333333,
+            "sd_pp": 1.5284966041828907,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "C": {
+            "nonzero_pairs": 0,
+            "delta_pp": 0.0,
+            "sd_pp": 0.0,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          },
+          "D": {
+            "nonzero_pairs": 0,
+            "delta_pp": 0.0,
+            "sd_pp": 0.0,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          },
+          "E": {
+            "nonzero_pairs": 0,
+            "delta_pp": 0.0,
+            "sd_pp": 0.0,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          },
+          "F": {
+            "nonzero_pairs": 0,
+            "delta_pp": 0.0,
+            "sd_pp": 0.0,
+            "p": 1.0,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 1.0
+          },
+          "G": {
+            "nonzero_pairs": 10,
+            "delta_pp": 1.4097222222222223,
+            "sd_pp": 1.002103625856494,
+            "p": 0.005859375,
+            "holm_within_dataset": 0.029296875,
+            "holm_global": 0.140625,
+            "bh_global": 0.015066964285714288
+          }
+        },
+        "COIL100_first20": {
+          "B": {
+            "nonzero_pairs": 10,
+            "delta_pp": 22.59722222222222,
+            "sd_pp": 6.756024086254181,
+            "p": 0.001953125,
+            "holm_within_dataset": 0.01171875,
+            "holm_global": 0.0703125,
+            "bh_global": 0.00703125
+          },
+          "C": {
+            "nonzero_pairs": 10,
+            "delta_pp": 12.256944444444445,
+            "sd_pp": 10.17151070678781,
+            "p": 0.009765625,
+            "holm_within_dataset": 0.048828125,
+            "holm_global": 0.1953125,
+            "bh_global": 0.017578125
+          },
+          "D": {
+            "nonzero_pairs": 10,
+            "delta_pp": 0.6111111111111112,
+            "sd_pp": 2.5159811564672374,
+            "p": 0.388671875,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 0.5381610576923077
+          },
+          "E": {
+            "nonzero_pairs": 10,
+            "delta_pp": 0.75,
+            "sd_pp": 2.623574797636398,
+            "p": 0.322265625,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 0.4640625
+          },
+          "F": {
+            "nonzero_pairs": 10,
+            "delta_pp": -0.4236111111111111,
+            "sd_pp": 1.663593488689597,
+            "p": 0.509765625,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 0.6796875
+          },
+          "G": {
+            "nonzero_pairs": 5,
+            "delta_pp": 0.0625,
+            "sd_pp": 0.12444148199736677,
+            "p": 0.25,
+            "holm_within_dataset": 1.0,
+            "holm_global": 1.0,
+            "bh_global": 0.375
+          }
+        }
+      }
+    }
+  },
+  "friedman": {
+    "ACC": {
+      "median_gain_pp": 8.51236111111109,
+      "chi2_f": 26.399999999999988,
+      "p_perm": 0.00034,
+      "p_holm": 0.00034,
+      "f_id": 4.782608695652169,
+      "p_id": 0.00017138199474542315,
+      "cd_05": 5.530718659350599,
+      "avg_ranks": {
+        "K-means": 7.166666666666667,
+        "NMF": 7.5,
+        "GNMF": 4.833333333333333,
+        "NTR-MU": 7.5,
+        "GNTR-MU": 4.0,
+        "HGNTR-MU": 3.6666666666666665,
+        "AGRNTR": 7.666666666666667,
+        "R-CDC": 4.833333333333333,
+        "N-DSC": 6.5,
+        "TMANTR": 1.3333333333333333
+      }
+    },
+    "NMI": {
+      "median_gain_pp": 3.058766784661323,
+      "chi2_f": 35.199999999999996,
+      "p_perm": 1e-05,
+      "p_holm": 3.0000000000000004e-05,
+      "f_id": 9.361702127659571,
+      "p_id": 7.672804080982587e-08,
+      "cd_05": 5.530718659350599,
+      "avg_ranks": {
+        "K-means": 6.333333333333333,
+        "NMF": 8.166666666666666,
+        "GNMF": 4.666666666666667,
+        "NTR-MU": 8.333333333333334,
+        "GNTR-MU": 4.0,
+        "HGNTR-MU": 3.0,
+        "AGRNTR": 8.833333333333334,
+        "R-CDC": 5.0,
+        "N-DSC": 5.333333333333333,
+        "TMANTR": 1.3333333333333333
+      }
+    },
+    "ARI": {
+      "median_gain_pp": 7.323958422303264,
+      "chi2_f": 33.636363636363654,
+      "p_perm": 2e-05,
+      "p_holm": 4e-05,
+      "f_id": 8.258928571428584,
+      "p_id": 3.993273398616992e-07,
+      "cd_05": 5.530718659350599,
+      "avg_ranks": {
+        "K-means": 6.0,
+        "NMF": 7.666666666666667,
+        "GNMF": 4.333333333333333,
+        "NTR-MU": 7.666666666666667,
+        "GNTR-MU": 3.5,
+        "HGNTR-MU": 2.5,
+        "AGRNTR": 7.666666666666667,
+        "R-CDC": 6.166666666666667,
+        "N-DSC": 8.0,
+        "TMANTR": 1.5
+      }
+    }
+  }
+}

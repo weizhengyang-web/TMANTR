@@ -6,6 +6,7 @@ arguments
     source (1,1) string
     outputFile (1,1) string
 end
+assert(~isfile(outputFile),'Output already exists. Choose a new path.');
 root = fileparts(fileparts(mfilename('fullpath')));
 manifest = jsondecode(fileread(fullfile(root,'configs','datasets.json')));
 info = manifest.(dataset);

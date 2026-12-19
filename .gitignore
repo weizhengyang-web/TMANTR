@@ -8,3 +8,7 @@
 *.log
 .DS_Store
 Thumbs.db
+
+/third_party/
+__pycache__/
+.venv/

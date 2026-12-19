@@ -1,17 +1,23 @@
 {
   "Yale": {
-    "id": "main",
+    "r": [
+      3,
+      3,
+      5
+    ],
+    "k": 3,
     "p": {
-      "alpha": 0.03,
-      "gamma": 0.1,
-      "beta": 2,
+      "alpha": 0.01,
+      "beta": 0.5,
+      "gamma": 0.0001,
       "nu": 1,
-      "lambda": 0.01,
-      "xi": 0.01,
+      "lambda": 0.001,
+      "xi": 0.001,
       "rho": 1
     },
     "o": {
-      "maxIter": 200,
+      "maxIter": 100,
+      "minIter": 10,
       "coreSteps": 20,
       "zSteps": 20,
       "projectionMax": 2000,
@@ -19,35 +25,35 @@
       "initStarts": 20,
       "initScans": 50,
       "labelScans": 10,
-      "tol": 0,
+      "tol": 1e-06,
       "stableRounds": 5,
-      "mode": "joint",
-      "swapBudget": 10,
-      "jointEvery": 10,
-      "jointMoves": 6,
-      "jointSwaps": 6,
-      "fixedZ": false
-    },
-    "r": [
-      3,
-      3,
-      5
-    ],
-    "k": 15
+      "mode": "baseline",
+      "initGraph": "Z_prop",
+      "initY": "mixed",
+      "initPropSteps": 50,
+      "projector": "newton",
+      "verbose": false
+    }
   },
   "ORL": {
-    "id": "main",
+    "r": [
+      10,
+      4,
+      4
+    ],
+    "k": 5,
     "p": {
-      "alpha": 0.03,
-      "gamma": 0.1,
-      "beta": 2,
-      "nu": 1,
+      "alpha": 0.1,
+      "beta": 5,
+      "gamma": 0.01,
+      "nu": 0.1,
       "lambda": 0.01,
-      "xi": 0.01,
+      "xi": 0.001,
       "rho": 1
     },
     "o": {
-      "maxIter": 200,
+      "maxIter": 100,
+      "minIter": 10,
       "coreSteps": 20,
       "zSteps": 20,
       "projectionMax": 2000,
@@ -55,35 +61,36 @@
       "initStarts": 20,
       "initScans": 50,
       "labelScans": 10,
-      "tol": 0,
+      "tol": 1e-06,
       "stableRounds": 5,
-      "mode": "joint",
-      "swapBudget": 10,
-      "jointEvery": 10,
-      "jointMoves": 6,
-      "jointSwaps": 6,
-      "fixedZ": false
-    },
-    "r": [
-      3,
-      3,
-      5
-    ],
-    "k": 15
+      "mode": "baseline",
+      "initGraph": "Z_prop",
+      "initY": "mixed",
+      "initPropSteps": 50,
+      "projector": "newton",
+      "verbose": false
+    }
   },
   "GT": {
-    "id": "main",
+    "r": [
+      25,
+      5,
+      5,
+      2
+    ],
+    "k": 5,
     "p": {
-      "alpha": 0.03,
-      "gamma": 0.1,
-      "beta": 2,
+      "alpha": 0.1,
+      "beta": 10,
+      "gamma": 0.01,
       "nu": 1,
-      "lambda": 0.01,
+      "lambda": 0.001,
       "xi": 0.01,
       "rho": 1
     },
     "o": {
-      "maxIter": 200,
+      "maxIter": 100,
+      "minIter": 10,
       "coreSteps": 20,
       "zSteps": 20,
       "projectionMax": 2000,
@@ -91,36 +98,36 @@
       "initStarts": 20,
       "initScans": 50,
       "labelScans": 10,
-      "tol": 0,
+      "tol": 1e-06,
       "stableRounds": 5,
-      "mode": "joint",
-      "swapBudget": 10,
-      "jointEvery": 10,
-      "jointMoves": 6,
-      "jointSwaps": 6,
-      "fixedZ": false
-    },
-    "r": [
-      3,
-      3,
-      3,
-      5
-    ],
-    "k": 15
+      "mode": "baseline",
+      "initGraph": "Z_prop",
+      "initY": "mixed",
+      "initPropSteps": 50,
+      "projector": "newton",
+      "verbose": false
+    }
   },
   "Faces94": {
-    "id": "main",
+    "r": [
+      3,
+      3,
+      3,
+      24
+    ],
+    "k": 10,
     "p": {
-      "alpha": 0.03,
-      "gamma": 0.1,
-      "beta": 2,
-      "nu": 1,
-      "lambda": 0.01,
-      "xi": 0.01,
+      "alpha": 0.1,
+      "beta": 10,
+      "gamma": 0.0001,
+      "nu": 0.1,
+      "lambda": 0.0001,
+      "xi": 0.1,
       "rho": 1
     },
     "o": {
-      "maxIter": 200,
+      "maxIter": 100,
+      "minIter": 10,
       "coreSteps": 20,
       "zSteps": 20,
       "projectionMax": 2000,
@@ -128,36 +135,35 @@
       "initStarts": 20,
       "initScans": 50,
       "labelScans": 10,
-      "tol": 0,
+      "tol": 1e-06,
       "stableRounds": 5,
-      "mode": "joint",
-      "swapBudget": 10,
-      "jointEvery": 10,
-      "jointMoves": 6,
-      "jointSwaps": 6,
-      "fixedZ": false
-    },
-    "r": [
-      3,
-      3,
-      3,
-      5
-    ],
-    "k": 15
+      "mode": "baseline",
+      "initGraph": "Z_prop",
+      "initY": "mixed",
+      "initPropSteps": 50,
+      "projector": "newton",
+      "verbose": false
+    }
   },
   "COIL20": {
-    "id": "main",
+    "r": [
+      4,
+      3,
+      5
+    ],
+    "k": 5,
     "p": {
-      "alpha": 0.03,
-      "gamma": 0.1,
-      "beta": 2,
-      "nu": 1,
-      "lambda": 0.01,
-      "xi": 0.01,
+      "alpha": 0.001,
+      "beta": 0.1,
+      "gamma": 0.0001,
+      "nu": 0.01,
+      "lambda": 1,
+      "xi": 0.001,
       "rho": 1
     },
     "o": {
-      "maxIter": 200,
+      "maxIter": 100,
+      "minIter": 10,
       "coreSteps": 20,
       "zSteps": 20,
       "projectionMax": 2000,
@@ -165,35 +171,36 @@
       "initStarts": 20,
       "initScans": 50,
       "labelScans": 10,
-      "tol": 0,
+      "tol": 1e-06,
       "stableRounds": 5,
-      "mode": "joint",
-      "swapBudget": 10,
-      "jointEvery": 10,
-      "jointMoves": 6,
-      "jointSwaps": 6,
-      "fixedZ": false
-    },
-    "r": [
-      3,
-      3,
-      5
-    ],
-    "k": 15
+      "mode": "baseline",
+      "initGraph": "Z_prop",
+      "initY": "mixed",
+      "initPropSteps": 50,
+      "projector": "newton",
+      "verbose": false
+    }
   },
   "COIL100_first20": {
-    "id": "main",
+    "r": [
+      4,
+      2,
+      2,
+      5
+    ],
+    "k": 5,
     "p": {
-      "alpha": 0.03,
-      "gamma": 0.1,
-      "beta": 2,
-      "nu": 1,
+      "alpha": 0.3,
+      "beta": 0.5,
+      "gamma": 0.0001,
+      "nu": 0.001,
       "lambda": 0.01,
-      "xi": 0.01,
+      "xi": 0.001,
       "rho": 1
     },
     "o": {
-      "maxIter": 200,
+      "maxIter": 100,
+      "minIter": 10,
       "coreSteps": 20,
       "zSteps": 20,
       "projectionMax": 2000,
@@ -201,21 +208,14 @@
       "initStarts": 20,
       "initScans": 50,
       "labelScans": 10,
-      "tol": 0,
+      "tol": 1e-06,
       "stableRounds": 5,
-      "mode": "joint",
-      "swapBudget": 10,
-      "jointEvery": 10,
-      "jointMoves": 6,
-      "jointSwaps": 6,
-      "fixedZ": false
-    },
-    "r": [
-      3,
-      3,
-      3,
-      5
-    ],
-    "k": 15
+      "mode": "baseline",
+      "initGraph": "Z_prop",
+      "initY": "mixed",
+      "initPropSteps": 50,
+      "projector": "newton",
+      "verbose": false
+    }
   }
 }

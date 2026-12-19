@@ -1,5 +1,6 @@
 function prepare_coil100(source, outputFile)
 % Recreate the 20-class RGB tensor using MATLAB's archived bicubic procedure.
+assert(~isfile(outputFile),'Output already exists. Choose a new path.');
 files = dir(fullfile(source, '*.png'));
 objects = nan(numel(files), 1);
 angles = objects;
